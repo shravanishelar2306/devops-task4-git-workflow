@@ -1,0 +1,14 @@
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Environment and secrets
+.env
+*.pem
+*.key
+
+# Python / build artifacts
+__pycache__/
+*.pyc
+venv/
